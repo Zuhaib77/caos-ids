@@ -1,0 +1,22 @@
+\begin{table*}[!t]
+\centering
+\footnotesize
+\caption{Experiment protocol: training/testing architectures, known and unknown (held-out) families, and hash counts (seed 42; other seeds differ by at most a few hashes due to the random hash-grouped split). ``All 5'' = Benign, Mirai, DarkNexus, Gafgyt, Generic. Train/Val/Test hash counts are the independent sample sizes each closed-set result rests on; the Unknown column is the held-out family's test-only hash count for open-set experiments.}
+\label{tab:protocol}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llll l cc}
+\toprule
+\textbf{Exp} & \textbf{Train arch(s)} & \textbf{Test arch} & \textbf{Known} & \textbf{Unknown} & \textbf{Train/Val/Test hashes} & \textbf{Unk.\ hashes} \\
+\midrule
+E1/E2 & MIPSEL & MIPSEL & All 5 & -- & 2744 / 393 / 785 & -- \\
+E3 & MIPSEL+MIPS & x86 & All 5 & -- & 7170 / 797 / 4262 & -- \\
+E4 & MIPSEL+x86 & MIPS & All 5 & -- & 7365 / 819 / 4045 & -- \\
+E5a & MIPSEL & MIPSEL & 4 of 5 (1 held out) & DarkNexus & 2717 / 389 / 816 & 39 \\
+E5a & MIPSEL & MIPSEL & 4 of 5 (1 held out) & Gafgyt & 2730 / 390 / 802 & 21 \\
+E5a & MIPSEL & MIPSEL & 4 of 5 (1 held out) & Generic & 2742 / 392 / 788 & 4 \\
+E5b & MIPSEL+MIPS+x86 & ARM & All 5 & Tsunami & 11006 / 1223 / 4791 & 3 \\
+E5b & MIPSEL+MIPS+x86 & ARM & All 5 & DarkNexus & 10888 / 1210 / 4791 & 88 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

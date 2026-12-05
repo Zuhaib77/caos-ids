@@ -1,0 +1,61 @@
+exp,unit,scope,seed,signal,n_known,n_unknown,auroc
+E5a_lofo,family_DarkNexus,same-arch,42,Ensemble,777,39,0.7729267729267728
+E5a_lofo,family_DarkNexus,same-arch,42,Prototype distance,777,39,0.6246906246906248
+E5a_lofo,family_DarkNexus,same-arch,42,Energy,777,39,0.772101772101772
+E5a_lofo,family_DarkNexus,same-arch,42,1 - max softmax,777,39,0.7735207735207736
+E5a_lofo,family_DarkNexus,same-arch,43,Ensemble,777,39,0.792957792957793
+E5a_lofo,family_DarkNexus,same-arch,43,Prototype distance,777,39,0.6447216447216448
+E5a_lofo,family_DarkNexus,same-arch,43,Energy,777,39,0.7992937992937993
+E5a_lofo,family_DarkNexus,same-arch,43,1 - max softmax,777,39,0.7908457908457909
+E5a_lofo,family_DarkNexus,same-arch,44,Ensemble,777,39,0.8056958056958057
+E5a_lofo,family_DarkNexus,same-arch,44,Prototype distance,777,39,0.4857274857274857
+E5a_lofo,family_DarkNexus,same-arch,44,Energy,777,39,0.8087318087318087
+E5a_lofo,family_DarkNexus,same-arch,44,1 - max softmax,777,39,0.8164868164868164
+E5a_lofo,family_DarkNexus,same-arch,45,Ensemble,777,39,0.8185328185328185
+E5a_lofo,family_DarkNexus,same-arch,45,Prototype distance,777,39,0.5765435765435766
+E5a_lofo,family_DarkNexus,same-arch,45,Energy,777,39,0.8228558228558228
+E5a_lofo,family_DarkNexus,same-arch,45,1 - max softmax,777,39,0.8243738243738244
+E5a_lofo,family_DarkNexus,same-arch,46,Ensemble,777,39,0.754116754116754
+E5a_lofo,family_DarkNexus,same-arch,46,Prototype distance,777,39,0.7176187176187176
+E5a_lofo,family_DarkNexus,same-arch,46,Energy,777,39,0.7560967560967561
+E5a_lofo,family_DarkNexus,same-arch,46,1 - max softmax,777,39,0.7516087516087516
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),42,Ensemble,4703,88,0.5549902866642182
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),42,Prototype distance,4703,88,0.5079760501034156
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),42,Energy,4703,88,0.5671234995070844
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),42,1 - max softmax,4703,88,0.5597418475634508
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),43,Ensemble,4703,88,0.5565113177275626
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),43,Prototype distance,4703,88,0.5184456729746969
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),43,Energy,4703,88,0.6046865637020857
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),43,1 - max softmax,4703,88,0.5997163319351284
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),44,Ensemble,4703,88,0.4215684379409661
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),44,Prototype distance,4703,88,0.45014545841145887
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),44,Energy,4703,88,0.42679720874490173
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),44,1 - max softmax,4703,88,0.42691318887363966
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),45,Ensemble,4703,88,0.5167977886455454
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),45,Prototype distance,4703,88,0.4639905862795508
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),45,Energy,4703,88,0.5976504358919839
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),45,1 - max softmax,4703,88,0.5546073106141147
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),46,Ensemble,4703,88,0.4782513096089537
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),46,Prototype distance,4703,88,0.4779565267817448
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),46,Energy,4703,88,0.5199026733419674
+E5b_unseen_arch_family,family_DarkNexus,ARM (unseen),46,1 - max softmax,4703,88,0.5299373707304815
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),42,Ensemble,4788,3,0.23057644110275685
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),42,Prototype distance,4788,3,0.2206209969367864
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),42,Energy,4788,3,0.15469228627123366
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),42,1 - max softmax,4788,3,0.25027847396268443
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),43,Ensemble,4788,3,0.13693957115009747
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),43,Prototype distance,4788,3,0.1659704817599554
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),43,Energy,4788,3,0.24422166527429684
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),43,1 - max softmax,4788,3,0.33006126427179056
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),44,Ensemble,4788,3,0.17279309384572542
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),44,Prototype distance,4788,3,0.8048593706488443
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),44,Energy,4788,3,0.10985797827903092
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),44,1 - max softmax,4788,3,0.13123085491506542
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),45,Ensemble,4788,3,0.5224867724867726
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),45,Prototype distance,4788,3,0.5971177944862156
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),45,Energy,4788,3,0.1610275689223058
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),45,1 - max softmax,4788,3,0.43560289612921194
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),46,Ensemble,4788,3,0.48893065998329144
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),46,Prototype distance,4788,3,0.5859092174881648
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),46,Energy,4788,3,0.3913255360623782
+E5b_unseen_arch_family,family_Tsunami,ARM (unseen),46,1 - max softmax,4788,3,0.4502227791701475

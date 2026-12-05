@@ -1,0 +1,19 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Design effect of the flow-level open-set AUROC for every model, with the effective sample size in parentheses (mean over five seeds). The design effect is the ratio of the hash-cluster bootstrap variance to the independent-flow bootstrap variance, and the effective sample size is the number of flows divided by it. Flows were uniformly subsampled to 60{,}000 per run.}
+\label{tab:design-effect-all}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Fold} & \textbf{CAOS-IDS} & \textbf{Plain MLP} & \textbf{RF} & \textbf{XGBoost} & \textbf{LightGBM} \\
+\midrule
+same-arch DarkNexus & 211 (349) & 222 (409) & 228 (293) & 212 (289) & 200 (306) \\
+same-arch Gafgyt & 482 (144) & 424 (148) & 339 (188) & 320 (188) & 362 (168) \\
+\textrightarrow{}ARM DarkNexus & 195 (364) & 278 (362) & 277 (251) & 207 (387) & 353 (192) \\
+same-arch Generic & 242 (342) & 172 (367) & 250 (245) & 211 (297) & 190 (332) \\
+\textrightarrow{}ARM Tsunami & 40 (2658) & 51 (1203) & 78 (877) & 89 (828) & 54 (1392) \\
+\bottomrule
+\end{tabular}}
+\end{table}

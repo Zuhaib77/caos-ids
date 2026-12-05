@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\centering
+\caption{Closed-set hash-level macro-F1 (mean \textpm{} standard deviation over five seeds), all models, on identical protocols. Best model per row in bold.}
+\label{tab:closed-set-comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Condition} & \textbf{RF} & \textbf{XGBoost} & \textbf{LightGBM} & \textbf{Plain MLP} & \textbf{CAOS-IDS} \\
+\midrule
+MIPSEL (same-arch) & 0.513 \textpm{} 0.046 & \textbf{0.613 \textpm{} 0.072} & 0.580 \textpm{} 0.085 & -- & 0.542 \textpm{} 0.056 \\
+x86 (unseen) & \textbf{0.405 \textpm{} 0.011} & 0.395 \textpm{} 0.000 & 0.397 \textpm{} 0.003 & 0.339 \textpm{} 0.038 & 0.340 \textpm{} 0.038 \\
+MIPS (unseen) & 0.552 \textpm{} 0.010 & \textbf{0.611 \textpm{} 0.021} & 0.574 \textpm{} 0.018 & 0.469 \textpm{} 0.021 & 0.495 \textpm{} 0.018 \\
+ARM (unseen, DarkNexus-out) & 0.147 \textpm{} 0.000 & 0.147 \textpm{} 0.000 & \textbf{0.148 \textpm{} 0.001} & 0.075 \textpm{} 0.054 & 0.128 \textpm{} 0.053 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

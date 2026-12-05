@@ -1,0 +1,17 @@
+\begin{table}[!htb]
+\centering
+\caption{E6: component ablation, same-architecture MIPSEL.}
+\label{tab:e6}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Variant} & \textbf{Macro-F1} & \textbf{$\Delta$ vs full} \\
+\midrule
+no SupCon &0.567 \textpm{} 0.069 & +0.027 \\
+full &0.539 \textpm{} 0.056 & -- \\
+no GRL &0.539 \textpm{} 0.056 & +0.000 \\
+SAR only &0.520 \textpm{} 0.022 & \textminus{}0.020 \\
+no class weighting &0.518 \textpm{} 0.017 & \textminus{}0.022 \\
+PCAP only &0.271 \textpm{} 0.015 & \textminus{}0.269 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,38 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Label-free threshold calibration for the CAOS-IDS open-set score, hash level, mean \textpm{} standard deviation over five seeds. Known-rejection rate is the fraction of known hashes flagged UNKNOWN (false alarms); UDR is the fraction of unknown hashes flagged; informedness is UDR minus known-rejection rate (zero indicates no discrimination at the chosen operating point). Closed-set folds contain no unknown hashes.}
+\label{tab:calibration}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llccc}
+\toprule
+\textbf{Fold} & \textbf{Threshold rule} & \textbf{Known rejected} & \textbf{UDR} & \textbf{Informedness} \\
+\midrule
+\textrightarrow{}x86 (closed set) & Deployed (known-only validation) & 0.46\textpm{}0.17 & --- & --- \\
+ & Target quantile (5\% alarm budget) & 0.05\textpm{}0.00 & --- & --- \\
+ & Target Otsu & 0.33\textpm{}0.10 & --- & --- \\
+ & Target median/MAD & 0.19\textpm{}0.11 & --- & --- \\
+\midrule
+\textrightarrow{}MIPS (closed set) & Deployed (known-only validation) & 0.02\textpm{}0.01 & --- & --- \\
+ & Target quantile (5\% alarm budget) & 0.05\textpm{}0.00 & --- & --- \\
+ & Target Otsu & 0.39\textpm{}0.01 & --- & --- \\
+ & Target median/MAD & 0.42\textpm{}0.01 & --- & --- \\
+\midrule
+same-arch DarkNexus & Deployed (known-only validation) & 0.04\textpm{}0.02 & 0.08\textpm{}0.06 & 0.04\textpm{}0.05 \\
+ & Target quantile (5\% alarm budget) & 0.05\textpm{}0.00 & 0.10\textpm{}0.05 & 0.05\textpm{}0.05 \\
+ & Target Otsu & 0.32\textpm{}0.17 & 0.82\textpm{}0.41 & 0.50\textpm{}0.25 \\
+ & Target median/MAD & 0.41\textpm{}0.01 & 1.00\textpm{}0.00 & 0.59\textpm{}0.01 \\
+\midrule
+same-arch Gafgyt & Deployed (known-only validation) & 0.03\textpm{}0.02 & 0.06\textpm{}0.04 & 0.02\textpm{}0.04 \\
+ & Target quantile (5\% alarm budget) & 0.05\textpm{}0.00 & 0.24\textpm{}0.17 & 0.19\textpm{}0.18 \\
+ & Target Otsu & 0.24\textpm{}0.20 & 0.60\textpm{}0.53 & 0.36\textpm{}0.32 \\
+ & Target median/MAD & 0.43\textpm{}0.01 & 1.00\textpm{}0.00 & 0.57\textpm{}0.01 \\
+\midrule
+\textrightarrow{}ARM DarkNexus & Deployed (known-only validation) & 0.61\textpm{}0.14 & 0.60\textpm{}0.16 & \textminus{}0.01\textpm{}0.11 \\
+ & Target quantile (5\% alarm budget) & 0.05\textpm{}0.00 & 0.04\textpm{}0.03 & \textminus{}0.01\textpm{}0.03 \\
+ & Target Otsu & 0.51\textpm{}0.12 & 0.52\textpm{}0.02 & 0.01\textpm{}0.12 \\
+ & Target median/MAD & 0.03\textpm{}0.03 & 0.03\textpm{}0.06 & \textminus{}0.00\textpm{}0.03 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,11 @@
+{
+  "exp_id": "E7_efficiency",
+  "device": "cuda",
+  "n_parameters": 201222,
+  "model_size_bytes": 830239,
+  "model_size_mb": 0.83,
+  "inference_n_samples": 2000,
+  "inference_total_s": 0.0010385999994468875,
+  "inference_latency_ms_per_sample": 0.0005192999997234438,
+  "peak_gpu_memory_mb": 27.825664
+}

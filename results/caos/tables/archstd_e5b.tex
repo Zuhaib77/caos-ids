@@ -1,0 +1,21 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Per-architecture standardisation on the open-set protocol E5b (DarkNexus withheld, unseen ARM), hash level. $\Delta$ is the paired hash-cluster bootstrap difference in AUROC (standardised minus baseline) with its 95\% interval. The last four columns give the share of known and of unknown hashes flagged unknown at the deployed threshold.}
+\label{tab:archstd-e5b}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rcccrrrr}
+\toprule
+ & \multicolumn{2}{c}{\textbf{AUROC}} & & \multicolumn{2}{c}{\textbf{Known flagged}} & \multicolumn{2}{c}{\textbf{Unknown flagged}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+\textbf{Seed} & base & std. & \textbf{$\Delta$ [95\% CI]} & base & std. & base & std. \\
+\midrule
+42 & 0.55 & 0.51 & \textminus{}0.05 [\textminus{}0.11, +0.01] & 44\% & 7\% & 53\% & 7\% \\
+43 & 0.56 & 0.41 & \textminus{}0.14 [\textminus{}0.20, \textminus{}0.08] & 77\% & 3\% & 89\% & 1\% \\
+44 & 0.42 & 0.52 & +0.10 [+0.02, +0.20] & 67\% & 4\% & 56\% & 8\% \\
+45 & 0.52 & 0.47 & \textminus{}0.05 [\textminus{}0.13, +0.03] & 50\% & 13\% & 48\% & 11\% \\
+46 & 0.48 & 0.46 & \textminus{}0.02 [\textminus{}0.08, +0.05] & 68\% & 5\% & 56\% & 6\% \\
+\bottomrule
+\end{tabular}}
+\end{table}

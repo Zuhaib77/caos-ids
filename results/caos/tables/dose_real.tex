@@ -1,0 +1,29 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Full CAOS-IDS on unseen x86 (E3) and unseen MIPS (E4) after removing $k$ features, hash level, mean$\pm$SD over seeds 42--46. Leakage-ranked removal drops the $k$ most architecture-identifying features; the random control drops $k$ features chosen at random (a different subset per seed). Per-family F1 is shown for Mirai and Benign; the other three families score at or near zero in most conditions.}
+\label{tab:dose-real}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrccc}
+\toprule
+\textbf{Protocol} & \textbf{Removal} & \textbf{$k$} & \textbf{Seeds} & \textbf{Macro-F1} & \textbf{F1 Mirai} & \textbf{F1 Benign} \\
+\midrule
+\textrightarrow{}x86 (E3) & Leakage-ranked & 0 & 5 & $0.154\pm0.059$ & 0.58 & 0.19 \\
+\textrightarrow{}x86 (E3) & Leakage-ranked & 44 & 5 & $0.340\pm0.042$ & 0.83 & 0.87 \\
+\textrightarrow{}x86 (E3) & Leakage-ranked & 60 & 5 & $0.292\pm0.079$ & 0.53 & 0.89 \\
+\textrightarrow{}x86 (E3) & Leakage-ranked & 200 & 5 & $0.212\pm0.010$ & 0.00 & 0.93 \\
+\midrule
+\textrightarrow{}x86 (E3) & Random & 44 & 5 & $0.179\pm0.068$ & 0.48 & 0.41 \\
+\textrightarrow{}x86 (E3) & Random & 200 & 5 & $0.216\pm0.119$ & 0.67 & 0.41 \\
+\midrule
+\textrightarrow{}MIPS (E4) & Leakage-ranked & 0 & 5 & $0.387\pm0.040$ & 0.72 & 0.99 \\
+\textrightarrow{}MIPS (E4) & Leakage-ranked & 44 & 5 & $0.495\pm0.020$ & 0.93 & 1.00 \\
+\textrightarrow{}MIPS (E4) & Leakage-ranked & 60 & 5 & $0.467\pm0.007$ & 0.91 & 1.00 \\
+\textrightarrow{}MIPS (E4) & Leakage-ranked & 200 & 5 & $0.217\pm0.007$ & 0.00 & 0.95 \\
+\midrule
+\textrightarrow{}MIPS (E4) & Random & 44 & 5 & $0.386\pm0.025$ & 0.79 & 0.96 \\
+\textrightarrow{}MIPS (E4) & Random & 200 & 5 & $0.329\pm0.097$ & 0.60 & 0.94 \\
+\bottomrule
+\end{tabular}}
+\end{table}

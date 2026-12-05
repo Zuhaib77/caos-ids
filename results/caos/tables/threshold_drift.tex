@@ -1,0 +1,19 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Deployed-rule known-reject rate by target architecture and model: the fraction of known hashes flagged UNKNOWN at the threshold calibrated on known validation hashes of the training architectures, mean \textpm{} standard deviation over five seeds. The ARM column uses the DarkNexus-withheld fold. Values near zero or near one indicate a threshold that does not transfer to the target architecture.}
+\label{tab:drift}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{\textrightarrow{}x86} & \textbf{\textrightarrow{}MIPS} & \textbf{\textrightarrow{}ARM} \\
+\midrule
+CAOS-IDS & 0.46\textpm{}0.17 & 0.02\textpm{}0.01 & 0.61\textpm{}0.14 \\
+Plain MLP & 0.24\textpm{}0.07 & 0.02\textpm{}0.01 & 0.17\textpm{}0.24 \\
+RF & 0.04\textpm{}0.05 & 0.04\textpm{}0.02 & 1.00\textpm{}0.00 \\
+XGBoost & 0.04\textpm{}0.02 & 0.03\textpm{}0.01 & 0.96\textpm{}0.09 \\
+LightGBM & 0.02\textpm{}0.02 & 0.03\textpm{}0.01 & 1.00\textpm{}0.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}

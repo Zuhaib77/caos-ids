@@ -1,0 +1,160 @@
+# config_caos.yaml — CAOS-IDS experiment configuration.
+# Separate from config.yaml (the original PCAP-SAR benchmark's config) so
+# that pipeline stays untouched and independently reproducible.
+
+seed: 42
+# 5 seeds per Dr. Hoor Fatima's review (2026-09-27) — was [42, 43, 44]. The
+# 3-seed results are archived at results/caos/_archive_3seed_2026-09-15/.
+# E7 still uses seeds_multi[0] only (a single-seed efficiency measurement).
+seeds_multi: [42, 43, 44, 45, 46]
+
+baselines:
+  # Comparison models put on an EXISTING experiment's exact protocol via
+  # `run_experiments.py --baselines <EXP_ID>` (see run_experiments.py's
+  # run_baselines_for_experiment). classical_models reuses
+  # src/models/classical.py's get_model names (Random Forest is "rf", not
+  # "random_forest"). mlp_overrides runs CAOS-IDS's own network with SupCon
+  # and the GRL architecture-adversarial term both disabled — i.e. a plain
+  # fused MLP baseline — answering "does the contrastive/adversarial
+  # machinery beat a standard neural net", not just the tree ensembles.
+  classical_models: [rf, xgboost, lgbm]
+  mlp_overrides: {lambda_sc: 0.0, lambda_adv: 0.0}
+
+data:
+  data_root: "../Dataset"              # CIC-YNU-IoTMal2026 raw dataset root
+  schema_path: "data/caos/schema.json"
+  fused_dir: "data/caos/fused"
+  archs: [mipsel, mips, x86, arm]
+  # Unknown: unattributed residue, absent from the dataset authors' own
+  # combined.csv summary — dropped, not usable as ground truth for anything.
+  # Agent, Rudedevil: singleton hashes, excluded per the brief.
+  drop_labels: [Unknown, Agent, Rudedevil]
+
+split:
+  test_size: 0.20
+  val_size: 0.10
+  min_hashes_to_stratify: 3   # classes with fewer hashes forced entirely into train
+
+model:
+  embed_dim: 128
+  pcap_hidden: 128
+  sar_hidden: 256
+  fusion_hidden: 128
+  dropout: 0.1
+
+sampler:
+  # P families x K hashes-per-family x R flow-rows-per-hash per batch.
+  # See sampler.py docstring: this is what makes cross-architecture
+  # same-family SupCon pairs likely rather than accidental.
+  P: 5
+  K: 4
+  R: 4
+  steps_per_epoch: 300   # realistic setting; the pipeline smoke-test default (30-60) is NOT this
+
+training:
+  epochs: 40
+  early_stopping_patience: 8
+  lr: 0.001
+  weight_decay: 0.00001
+  scaler: standard
+  feature_clip_sigma: 20.0  # clip scaled features to +/-N sigma; see train_caos.py's
+                             # prepare_tensors comment — cross-arch test data can reach
+                             # tens of thousands of sigma on a feature with near-zero
+                             # train variance, which saturates the encoder and collapses
+                             # every prediction to one class (verified: E3 cross-arch,
+                             # 80,317 sigma on network.net-ip.fwddgm before this fix)
+  class_weighted_ce: true
+  class_weight_damping: 0.5   # sqrt-damped inverse frequency; see train_caos.py comment
+                               # (raw inverse-frequency overcorrects at this dataset's
+                               # ~300:1 imbalance ratio — verified in pipeline smoke test)
+
+losses:
+  temperature: 0.1        # SupCon temperature
+  lambda_sc: 1.0           # SupCon weight
+  lambda_adv: 1.0          # architecture-adversarial (GRL) weight
+  grl_max_lambda: 1.0      # GRL ramps 0 -> this value over training (grl_lambda_schedule)
+
+open_set:
+  target_known_tpr: 0.95   # threshold calibrated on known-only val data at this known-TPR
+
+# ──────────────────────────────────────────────────────────
+# Experiment matrix (E1-E7) — see the plan doc for full rationale.
+# run_experiments.py reads this section to drive each experiment.
+# ──────────────────────────────────────────────────────────
+experiments:
+  E1_baseline:
+    description: "Reproduce the strongest PCAP+SAR baseline (XGBoost, LightGBM, Random Forest), same-arch MIPSEL, no SMOTE. Anchor: F1-EVAL ~0.47 (SAR-20 HEFS baseline); full canonical schema expected higher."
+    type: classical
+    models: [rf, xgboost, lgbm]
+    split_mode: same_arch
+    split_kwargs: {arch: mipsel}
+    archs_needed: [mipsel]
+
+  E2_contrastive:
+    description: "CAOS-IDS vs E1 baseline, same-arch MIPSEL. Isolates the contrastive+fusion gain from cross-arch effects."
+    type: caos
+    split_mode: same_arch
+    split_kwargs: {arch: mipsel}
+    archs_needed: [mipsel]
+
+  E3_unseen_x86:
+    description: "Train MIPSEL+MIPS, test unseen x86."
+    type: caos
+    split_mode: cross_arch
+    split_kwargs: {train_archs: [mipsel, mips], test_arch: x86}
+    archs_needed: [mipsel, mips, x86]
+
+  E4_unseen_mips:
+    description: "Train MIPSEL+x86, test unseen MIPS."
+    type: caos
+    split_mode: cross_arch
+    split_kwargs: {train_archs: [mipsel, x86], test_arch: mips}
+    archs_needed: [mipsel, x86, mips]
+
+  E5a_lofo:
+    description: "Leave-one-family-out, same-arch MIPSEL. DarkNexus (131 hashes across archs) is the primary fold; Gafgyt (60) and Generic (47, <50 hash warning) reported with wide CIs flagged."
+    type: caos_open_set
+    split_mode: open_set_same_arch
+    split_kwargs: {arch: mipsel}
+    held_out_families: [DarkNexus, Gafgyt, Generic]
+    archs_needed: [mipsel]
+
+  E5b_unseen_arch_family:
+    description: "PRIMARY open-set result. Train MIPSEL+MIPS+x86, test ARM. Tsunami is natively unseen (ARM-only, 3 hashes) — no synthetic holdout construction. DarkNexus (91 ARM hashes) held out as a second, better-powered open-set fold on the same split."
+    type: caos_open_set
+    split_mode: open_set_cross_arch
+    split_kwargs: {train_archs: [mipsel, mips, x86], test_arch: arm}
+    held_out_families: [Tsunami, DarkNexus]
+    archs_needed: [mipsel, mips, x86, arm]
+
+  E6_ablation:
+    description: "Ablate each CAOS-IDS component separately, same-arch MIPSEL. Required by the brief: show SupCon, architecture-invariance (GRL), and open-set detection contributions separately."
+    type: caos_ablation
+    split_mode: same_arch
+    split_kwargs: {arch: mipsel}
+    archs_needed: [mipsel]
+    variants:
+      full: {}
+      no_supcon: {lambda_sc: 0.0}
+      no_grl: {lambda_adv: 0.0}
+      no_class_weighting: {class_weighted_ce: false}
+      pcap_only: {ablate_modality: pcap}
+      sar_only: {ablate_modality: sar}
+
+  E6b_cross_arch_ablation:
+    description: "GRL/SupCon contribution to cross-arch generalisation. E6's same-arch ablation cannot measure this — training on one architecture makes the arch discriminator a degenerate 1-class task, so no_grl there is a tautological null result, not evidence GRL is useless. Reuses E3's protocol (train MIPSEL+MIPS, test x86) so the two variants that matter for architecture-invariance actually have >1 architecture to be invariant across."
+    type: caos_ablation
+    split_mode: cross_arch
+    split_kwargs: {train_archs: [mipsel, mips], test_arch: x86}
+    archs_needed: [mipsel, mips, x86]
+    variants:
+      full: {}
+      no_grl: {lambda_adv: 0.0}
+      no_supcon: {lambda_sc: 0.0}
+
+  E7_efficiency:
+    description: "Inference latency/sample, parameter count, peak GPU memory, model size on disk. 1 seed."
+    type: caos_efficiency
+    split_mode: same_arch
+    split_kwargs: {arch: mipsel}
+    archs_needed: [mipsel]

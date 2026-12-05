@@ -1,0 +1,14 @@
+\begin{table*}[!t]
+\centering
+\caption{E1: classical baseline (Random Forest, XGBoost, LightGBM) on the canonical 377-feature schema, same-architecture MIPSEL, hash-group split, no SMOTE.}
+\label{tab:e1}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{Flow-level Macro-F1} & \textbf{Hash-level Macro-F1} & \textbf{Seeds} \\
+\midrule
+lgbm & 0.524 & 0.580 \textpm{} 0.085 & 5 \\
+rf & 0.483 & 0.513 \textpm{} 0.046 & 5 \\
+xgboost & 0.575 & 0.613 \textpm{} 0.072 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

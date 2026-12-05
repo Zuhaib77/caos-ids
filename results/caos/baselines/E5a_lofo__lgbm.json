@@ -1,0 +1,2633 @@
+{
+  "DarkNexus": [
+    {
+      "seed": 42,
+      "model": "lgbm",
+      "elapsed_s": 17.84826729999986,
+      "held_out_family": "DarkNexus",
+      "n_train_hashes": 2717,
+      "n_val_hashes": 389,
+      "n_test_hashes": 816,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.6108289309793247,
+          "weighted_f1": 0.9747334793441155,
+          "mcc": 0.9246084306683232,
+          "macro_fpr": 0.03217902203931337,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 15259
+            },
+            "Gafgyt": {
+              "f1": 0.45459518599562365,
+              "precision": 1.0,
+              "recall": 0.29415929203539826,
+              "fpr": 0.0,
+              "n_support": 2825
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 383
+            },
+            "Mirai": {
+              "f1": 0.9887205379216749,
+              "precision": 0.9776926902972118,
+              "recall": 1.0,
+              "fpr": 0.12871608815725347,
+              "n_support": 104180
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 122647,
+          "roc_auc_macro": 0.9165395790910223,
+          "pr_auc_macro": 0.6787812342726096
+        },
+        "hash_level": {
+          "macro_f1": 0.5983277591973244,
+          "weighted_f1": 0.9930674104587148,
+          "mcc": 0.989287534096763,
+          "macro_fpr": 0.0020833333333333333,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "Gafgyt": {
+              "f1": 0.4,
+              "precision": 1.0,
+              "recall": 0.25,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9933110367892977,
+              "precision": 0.9867109634551495,
+              "recall": 1.0,
+              "fpr": 0.008333333333333333,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 777,
+          "n_hashes": 777
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.5983277591973244,
+        "train_test_hash_macro_f1_gap": 0.4016722408026756,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 1.3082420946997075e-05,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.5029416606532249,
+        "open_set_f1": 0.3873460208393514,
+        "aupr_unknown": 0.07229993674970077,
+        "fpr_at_95_tpr": 0.9953010279001469,
+        "oscr": 0.5019191965595614,
+        "n_unknown": 10215,
+        "n_known": 122647,
+        "n_unknown_hashes": 39,
+        "n_unknown_rows": 10215,
+        "held_out_family": "DarkNexus",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.30125730125730127,
+          "open_set_f1": 0.3845026276402247,
+          "aupr_unknown": 0.03811519317191069,
+          "fpr_at_95_tpr": 0.9230769230769231,
+          "oscr": 0.3006633006633007,
+          "n_unknown": 39,
+          "n_known": 777,
+          "n_hashes": 816,
+          "confusion_matrix": [
+            [
+              474,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              290,
+              7
+            ],
+            [
+              0,
+              0,
+              0,
+              39,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "model": "lgbm",
+      "elapsed_s": 16.500932199996896,
+      "held_out_family": "DarkNexus",
+      "n_train_hashes": 2717,
+      "n_val_hashes": 389,
+      "n_test_hashes": 816,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.7631351615534829,
+          "weighted_f1": 0.9822110523558117,
+          "mcc": 0.932726669403359,
+          "macro_fpr": 0.024597459835103478,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 15294
+            },
+            "Gafgyt": {
+              "f1": 0.36605166051660515,
+              "precision": 1.0,
+              "recall": 0.2240289069557362,
+              "fpr": 0.0,
+              "n_support": 2214
+            },
+            "Generic": {
+              "f1": 0.6947207345065034,
+              "precision": 0.5322391559202814,
+              "recall": 1.0,
+              "fpr": 0.002743474793036112,
+              "n_support": 454
+            },
+            "Mirai": {
+              "f1": 0.9917682511908233,
+              "precision": 0.9867076218403522,
+              "recall": 0.9968810580951786,
+              "fpr": 0.0956463645473778,
+              "n_support": 127928
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 145890,
+          "roc_auc_macro": 0.9786914381672215,
+          "pr_auc_macro": 0.8472057656334998
+        },
+        "hash_level": {
+          "macro_f1": 0.7649888143176733,
+          "weighted_f1": 0.9939168315007242,
+          "mcc": 0.9892826359962693,
+          "macro_fpr": 0.0018846649484536083,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "Gafgyt": {
+              "f1": 0.4,
+              "precision": 1.0,
+              "recall": 0.25,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Generic": {
+              "f1": 0.6666666666666666,
+              "precision": 0.5,
+              "recall": 1.0,
+              "fpr": 0.001288659793814433,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9932885906040269,
+              "precision": 0.9899665551839465,
+              "recall": 0.9966329966329966,
+              "fpr": 0.00625,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 777,
+          "n_hashes": 777
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.7649888143176733,
+        "train_test_hash_macro_f1_gap": 0.2350111856823267,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 1.1086204656396425e-06,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.527692596695886,
+        "open_set_f1": 0.5883870833824624,
+        "aupr_unknown": 0.07053117123602028,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.5263815599137698,
+        "n_unknown": 10215,
+        "n_known": 145890,
+        "n_unknown_hashes": 39,
+        "n_unknown_rows": 10215,
+        "held_out_family": "DarkNexus",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.3415833415833416,
+          "open_set_f1": 0.5834168601907559,
+          "aupr_unknown": 0.03573869647972702,
+          "fpr_at_95_tpr": 0.9743589743589743,
+          "oscr": 0.3409233409233409,
+          "n_unknown": 39,
+          "n_known": 777,
+          "n_hashes": 816,
+          "confusion_matrix": [
+            [
+              474,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              286,
+              11
+            ],
+            [
+              0,
+              0,
+              0,
+              39,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "model": "lgbm",
+      "elapsed_s": 16.475259100003314,
+      "held_out_family": "DarkNexus",
+      "n_train_hashes": 2717,
+      "n_val_hashes": 389,
+      "n_test_hashes": 816,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.5932850825845628,
+          "weighted_f1": 0.9723608143902396,
+          "mcc": 0.8931055685470423,
+          "macro_fpr": 0.032968152186334296,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9982491407820504,
+              "precision": 1.0,
+              "recall": 0.996504401864319,
+              "fpr": 0.0,
+              "n_support": 15448
+            },
+            "Gafgyt": {
+              "f1": 0.38985148514851486,
+              "precision": 1.0,
+              "recall": 0.24212144504227517,
+              "fpr": 0.0,
+              "n_support": 2602
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.008631251999781488,
+              "n_support": 288
+            },
+            "Mirai": {
+              "f1": 0.9850397044076861,
+              "precision": 0.9796939719848693,
+              "recall": 0.9904440952320396,
+              "fpr": 0.12324135674555568,
+              "n_support": 110089
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 128427,
+          "roc_auc_macro": 0.9635496216431754,
+          "pr_auc_macro": 0.6492933529890618
+        },
+        "hash_level": {
+          "macro_f1": 0.5969557953161725,
+          "weighted_f1": 0.9904864316723972,
+          "mcc": 0.9786280153545159,
+          "macro_fpr": 0.0033719931271477665,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9978902953586498,
+              "precision": 1.0,
+              "recall": 0.9957894736842106,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "Gafgyt": {
+              "f1": 0.4,
+              "precision": 1.0,
+              "recall": 0.25,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.005154639175257732,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9899328859060402,
+              "precision": 0.9866220735785953,
+              "recall": 0.9932659932659933,
+              "fpr": 0.008333333333333333,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 777,
+          "n_hashes": 777
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.5969557953161725,
+        "train_test_hash_macro_f1_gap": 0.4030442046838275,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 1.9393312178372923e-08,
+      "open_set": {
+        "unknown_detection_rate": 0.009593734703866862,
+        "known_unknown_auroc": 0.4913525224172158,
+        "open_set_f1": 0.38385376587127096,
+        "aupr_unknown": 0.06874960369572782,
+        "fpr_at_95_tpr": 0.9953010279001469,
+        "oscr": 0.4883677169377313,
+        "n_unknown": 10215,
+        "n_known": 128427,
+        "n_unknown_hashes": 39,
+        "n_unknown_rows": 10215,
+        "held_out_family": "DarkNexus",
+        "hash_level": {
+          "unknown_detection_rate": 0.05128205128205128,
+          "known_unknown_auroc": 0.2769362769362769,
+          "open_set_f1": 0.38886504687015233,
+          "aupr_unknown": 0.03781952354100482,
+          "fpr_at_95_tpr": 0.9487179487179487,
+          "oscr": 0.27555027555027556,
+          "n_unknown": 39,
+          "n_known": 777,
+          "n_hashes": 816,
+          "confusion_matrix": [
+            [
+              456,
+              0,
+              0,
+              0,
+              19
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              282,
+              15
+            ],
+            [
+              0,
+              0,
+              0,
+              37,
+              2
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "model": "lgbm",
+      "elapsed_s": 15.539864899998065,
+      "held_out_family": "DarkNexus",
+      "n_train_hashes": 2717,
+      "n_val_hashes": 389,
+      "n_test_hashes": 816,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.6849094498631944,
+          "weighted_f1": 0.9837846009771573,
+          "mcc": 0.919724228046823,
+          "macro_fpr": 0.01747410879869942,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9983285812604463,
+              "precision": 1.0,
+              "recall": 0.996662740478995,
+              "fpr": 0.0,
+              "n_support": 15282
+            },
+            "Gafgyt": {
+              "f1": 0.7510151047588111,
+              "precision": 0.7202492211838006,
+              "recall": 0.7845266372582287,
+              "fpr": 0.005771764630266414,
+              "n_support": 2947
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0046053214236010075,
+              "n_support": 454
+            },
+            "Mirai": {
+              "f1": 0.99029411343352,
+              "precision": 0.9920208376685347,
+              "recall": 0.9885733898705031,
+              "fpr": 0.05951934914093026,
+              "n_support": 139849
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 158532,
+          "roc_auc_macro": 0.9910703000917642,
+          "pr_auc_macro": 0.6352060446959857
+        },
+        "hash_level": {
+          "macro_f1": 0.68444732131441,
+          "weighted_f1": 0.9922752770854038,
+          "mcc": 0.9813167624116086,
+          "macro_fpr": 0.0028524101105613423,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9978902953586498,
+              "precision": 1.0,
+              "recall": 0.9957894736842106,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "Gafgyt": {
+              "f1": 0.75,
+              "precision": 0.75,
+              "recall": 0.75,
+              "fpr": 0.00129366106080207,
+              "n_support": 4
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.003865979381443299,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.98989898989899,
+              "precision": 0.98989898989899,
+              "recall": 0.98989898989899,
+              "fpr": 0.00625,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 777,
+          "n_hashes": 777
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.68444732131441,
+        "train_test_hash_macro_f1_gap": 0.31555267868559,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 4.664520331876254e-06,
+      "open_set": {
+        "unknown_detection_rate": 0.026040137053352914,
+        "known_unknown_auroc": 0.4075689180240454,
+        "open_set_f1": 0.39268902475853057,
+        "aupr_unknown": 0.04842306226212132,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.40744390477689085,
+        "n_unknown": 10215,
+        "n_known": 158532,
+        "n_unknown_hashes": 39,
+        "n_unknown_rows": 10215,
+        "held_out_family": "DarkNexus",
+        "hash_level": {
+          "unknown_detection_rate": 0.05128205128205128,
+          "known_unknown_auroc": 0.3582813582813583,
+          "open_set_f1": 0.39423663200051656,
+          "aupr_unknown": 0.046150984368691236,
+          "fpr_at_95_tpr": 0.8717948717948718,
+          "oscr": 0.3581163581163581,
+          "n_unknown": 39,
+          "n_known": 777,
+          "n_hashes": 816,
+          "confusion_matrix": [
+            [
+              472,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              281,
+              16
+            ],
+            [
+              0,
+              0,
+              0,
+              37,
+              2
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "model": "lgbm",
+      "elapsed_s": 15.983793700001115,
+      "held_out_family": "DarkNexus",
+      "n_train_hashes": 2717,
+      "n_val_hashes": 389,
+      "n_test_hashes": 816,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.4955368205599383,
+          "weighted_f1": 0.9579203384768682,
+          "mcc": 0.8721687408208815,
+          "macro_fpr": 0.05004772420728742,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9993236061455213,
+              "precision": 1.0,
+              "recall": 0.9986481266898416,
+              "fpr": 0.0,
+              "n_support": 15534
+            },
+            "Gafgyt": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0027258166429106724,
+              "n_support": 3413
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 383
+            },
+            "Mirai": {
+              "f1": 0.9828236760942319,
+              "precision": 0.9691268653698386,
+              "recall": 0.9969131950511279,
+              "fpr": 0.197465080186239,
+              "n_support": 120189
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 139519,
+          "roc_auc_macro": 0.9220106513000355,
+          "pr_auc_macro": 0.5596962450633965
+        },
+        "hash_level": {
+          "macro_f1": 0.4968150289119027,
+          "weighted_f1": 0.9884539105386638,
+          "mcc": 0.9812393757324864,
+          "macro_fpr": 0.0034484152652005176,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9989462592202318,
+              "precision": 1.0,
+              "recall": 0.9978947368421053,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "Gafgyt": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.00129366106080207,
+              "n_support": 4
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.988313856427379,
+              "precision": 0.9801324503311258,
+              "recall": 0.9966329966329966,
+              "fpr": 0.0125,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 777,
+          "n_hashes": 777
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.4968150289119027,
+        "train_test_hash_macro_f1_gap": 0.5031849710880973,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 1.73703195160968e-08,
+      "open_set": {
+        "unknown_detection_rate": 0.04072442486539403,
+        "known_unknown_auroc": 0.5347007514809017,
+        "open_set_f1": 0.3864360031864212,
+        "aupr_unknown": 0.07899753468870782,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.5327024222586266,
+        "n_unknown": 10215,
+        "n_known": 139519,
+        "n_unknown_hashes": 39,
+        "n_unknown_rows": 10215,
+        "held_out_family": "DarkNexus",
+        "hash_level": {
+          "unknown_detection_rate": 0.02564102564102564,
+          "known_unknown_auroc": 0.3267333267333268,
+          "open_set_f1": 0.3816024485698957,
+          "aupr_unknown": 0.03508319339158576,
+          "fpr_at_95_tpr": 0.9743589743589743,
+          "oscr": 0.32604032604032607,
+          "n_unknown": 39,
+          "n_known": 777,
+          "n_hashes": 816,
+          "confusion_matrix": [
+            [
+              449,
+              0,
+              0,
+              0,
+              26
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              282,
+              15
+            ],
+            [
+              0,
+              0,
+              0,
+              38,
+              1
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "Gafgyt",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    }
+  ],
+  "Gafgyt": [
+    {
+      "seed": 42,
+      "model": "lgbm",
+      "elapsed_s": 16.232678399999713,
+      "held_out_family": "Gafgyt",
+      "n_train_hashes": 2730,
+      "n_val_hashes": 390,
+      "n_test_hashes": 802,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.6457009988762749,
+          "weighted_f1": 0.9839091852811594,
+          "mcc": 0.9492777404658262,
+          "macro_fpr": 0.02175115453197431,
+          "per_class": {
+            "Benign": {
+              "f1": 0.998621866386665,
+              "precision": 1.0,
+              "recall": 0.9972475260501998,
+              "fpr": 0.0,
+              "n_support": 15259
+            },
+            "DarkNexus": {
+              "f1": 0.5915492957746479,
+              "precision": 0.9987484355444305,
+              "recall": 0.42022116903633494,
+              "fpr": 8.437750495717842e-06,
+              "n_support": 1899
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 383
+            },
+            "Mirai": {
+              "f1": 0.9926328333437866,
+              "precision": 0.9853828617406464,
+              "recall": 0.9999902792763893,
+              "fpr": 0.08699618037740152,
+              "n_support": 102873
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 120414,
+          "roc_auc_macro": 0.9763729321699794,
+          "pr_auc_macro": 0.6974644135439052
+        },
+        "hash_level": {
+          "macro_f1": 0.7123500382880966,
+          "weighted_f1": 0.9940716951513116,
+          "mcc": 0.9894629759724768,
+          "macro_fpr": 0.002066115702479339,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9989462592202318,
+              "precision": 1.0,
+              "recall": 0.9978947368421053,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.8571428571428571,
+              "precision": 1.0,
+              "recall": 0.75,
+              "fpr": 0.0,
+              "n_support": 8
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9933110367892977,
+              "precision": 0.9867109634551495,
+              "recall": 1.0,
+              "fpr": 0.008264462809917356,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 781,
+          "n_hashes": 781
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.7123500382880966,
+        "train_test_hash_macro_f1_gap": 0.2876499617119034,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 9.772712341593603e-07,
+      "open_set": {
+        "unknown_detection_rate": 0.15612981580190272,
+        "known_unknown_auroc": 0.556672289229556,
+        "open_set_f1": 0.48990696168648584,
+        "aupr_unknown": 0.15672154623587325,
+        "fpr_at_95_tpr": 0.8433304095540112,
+        "oscr": 0.5555835095905608,
+        "n_unknown": 14821,
+        "n_known": 120414,
+        "n_unknown_hashes": 21,
+        "n_unknown_rows": 14821,
+        "held_out_family": "Gafgyt",
+        "hash_level": {
+          "unknown_detection_rate": 0.09523809523809523,
+          "known_unknown_auroc": 0.3340040241448692,
+          "open_set_f1": 0.520613750071261,
+          "aupr_unknown": 0.03238123081350892,
+          "fpr_at_95_tpr": 0.9047619047619048,
+          "oscr": 0.3336381927931224,
+          "n_unknown": 21,
+          "n_known": 781,
+          "n_hashes": 802,
+          "confusion_matrix": [
+            [
+              472,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              290,
+              7
+            ],
+            [
+              0,
+              0,
+              0,
+              19,
+              2
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "model": "lgbm",
+      "elapsed_s": 15.33195699999851,
+      "held_out_family": "Gafgyt",
+      "n_train_hashes": 2730,
+      "n_val_hashes": 390,
+      "n_test_hashes": 802,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.570559391209111,
+          "weighted_f1": 0.9762343247772391,
+          "mcc": 0.9094855146089765,
+          "macro_fpr": 0.03385502301049582,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 15294
+            },
+            "DarkNexus": {
+              "f1": 0.2931726907630522,
+              "precision": 1.0,
+              "recall": 0.17176470588235293,
+              "fpr": 0.0,
+              "n_support": 2550
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0030574183159739914,
+              "n_support": 288
+            },
+            "Mirai": {
+              "f1": 0.9890648740733919,
+              "precision": 0.9817197175696365,
+              "recall": 0.9965207709971471,
+              "fpr": 0.13236267372600927,
+              "n_support": 129339
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 147471,
+          "roc_auc_macro": 0.9920041438987415,
+          "pr_auc_macro": 0.7062935422374335
+        },
+        "hash_level": {
+          "macro_f1": 0.6334421004704811,
+          "weighted_f1": 0.9896195284539923,
+          "mcc": 0.981539213319521,
+          "macro_fpr": 0.003419686374231829,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.5454545454545454,
+              "precision": 1.0,
+              "recall": 0.375,
+              "fpr": 0.0,
+              "n_support": 8
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.001282051282051282,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.988313856427379,
+              "precision": 0.9801324503311258,
+              "recall": 0.9966329966329966,
+              "fpr": 0.012396694214876033,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 781,
+          "n_hashes": 781
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.6334421004704811,
+        "train_test_hash_macro_f1_gap": 0.3665578995295189,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 2.9609123153306882e-08,
+      "open_set": {
+        "unknown_detection_rate": 0.13771000607246475,
+        "known_unknown_auroc": 0.6628969426441506,
+        "open_set_f1": 0.4167782907675683,
+        "aupr_unknown": 0.1707492176676449,
+        "fpr_at_95_tpr": 0.9967613521354834,
+        "oscr": 0.6626217507645813,
+        "n_unknown": 14821,
+        "n_known": 147471,
+        "n_unknown_hashes": 21,
+        "n_unknown_rows": 14821,
+        "held_out_family": "Gafgyt",
+        "hash_level": {
+          "unknown_detection_rate": 0.14285714285714285,
+          "known_unknown_auroc": 0.47253216267300774,
+          "open_set_f1": 0.40543536563561594,
+          "aupr_unknown": 0.03734172373495543,
+          "fpr_at_95_tpr": 0.8571428571428571,
+          "oscr": 0.4723492469971344,
+          "n_unknown": 21,
+          "n_known": 781,
+          "n_hashes": 802,
+          "confusion_matrix": [
+            [
+              465,
+              0,
+              0,
+              0,
+              10
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              8
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              279,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              18,
+              3
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "model": "lgbm",
+      "elapsed_s": 15.924296500001219,
+      "held_out_family": "Gafgyt",
+      "n_train_hashes": 2730,
+      "n_val_hashes": 390,
+      "n_test_hashes": 802,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.6866499838931541,
+          "weighted_f1": 0.9728074298010129,
+          "mcc": 0.9040497462201683,
+          "macro_fpr": 0.02909085788164769,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 15448
+            },
+            "DarkNexus": {
+              "f1": 0.2972972972972973,
+              "precision": 1.0,
+              "recall": 0.1746031746031746,
+              "fpr": 0.0,
+              "n_support": 2394
+            },
+            "Generic": {
+              "f1": 0.463265306122449,
+              "precision": 0.301460823373174,
+              "recall": 1.0,
+              "fpr": 0.00836168251041236,
+              "n_support": 454
+            },
+            "Mirai": {
+              "f1": 0.98603733215287,
+              "precision": 0.9818539129795948,
+              "recall": 0.9902565527461332,
+              "fpr": 0.1080017490161784,
+              "n_support": 107970
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 126266,
+          "roc_auc_macro": 0.9864997055173699,
+          "pr_auc_macro": 0.861264958896826
+        },
+        "hash_level": {
+          "macro_f1": 0.7891498881431767,
+          "weighted_f1": 0.992117030022314,
+          "mcc": 0.984183861599324,
+          "macro_fpr": 0.00270714134350498,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.6666666666666666,
+              "precision": 1.0,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "n_support": 8
+            },
+            "Generic": {
+              "f1": 0.5,
+              "precision": 0.3333333333333333,
+              "recall": 1.0,
+              "fpr": 0.002564102564102564,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9899328859060402,
+              "precision": 0.9866220735785953,
+              "recall": 0.9932659932659933,
+              "fpr": 0.008264462809917356,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 781,
+          "n_hashes": 781
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.7891498881431767,
+        "train_test_hash_macro_f1_gap": 0.21085011185682334,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 4.37489696691884e-08,
+      "open_set": {
+        "unknown_detection_rate": 0.22677282234667026,
+        "known_unknown_auroc": 0.5815828409228997,
+        "open_set_f1": 0.4360001833247925,
+        "aupr_unknown": 0.1758439626300587,
+        "fpr_at_95_tpr": 0.7732271776533297,
+        "oscr": 0.577812334462142,
+        "n_unknown": 14821,
+        "n_known": 126266,
+        "n_unknown_hashes": 21,
+        "n_unknown_rows": 14821,
+        "held_out_family": "Gafgyt",
+        "hash_level": {
+          "unknown_detection_rate": 0.14285714285714285,
+          "known_unknown_auroc": 0.4196695323455886,
+          "open_set_f1": 0.4127232486617203,
+          "aupr_unknown": 0.04949101645599311,
+          "fpr_at_95_tpr": 0.8095238095238095,
+          "oscr": 0.41875495396622153,
+          "n_unknown": 21,
+          "n_known": 781,
+          "n_hashes": 802,
+          "confusion_matrix": [
+            [
+              468,
+              0,
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              286,
+              11
+            ],
+            [
+              0,
+              0,
+              0,
+              18,
+              3
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "model": "lgbm",
+      "elapsed_s": 15.30059760000222,
+      "held_out_family": "Gafgyt",
+      "n_train_hashes": 2730,
+      "n_val_hashes": 390,
+      "n_test_hashes": 802,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.6824475415784199,
+          "weighted_f1": 0.9891101817972542,
+          "mcc": 0.9441089605996552,
+          "macro_fpr": 0.011991049535542218,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9992469139844798,
+              "precision": 1.0,
+              "recall": 0.998494961392488,
+              "fpr": 0.0,
+              "n_support": 15282
+            },
+            "DarkNexus": {
+              "f1": 0.7369685323084314,
+              "precision": 0.690990990990991,
+              "recall": 0.7895007720020587,
+              "fpr": 0.004442659896899205,
+              "n_support": 1943
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.002409221680432122,
+              "n_support": 288
+            },
+            "Mirai": {
+              "f1": 0.9935747200207686,
+              "precision": 0.9948014440433213,
+              "recall": 0.9923510177035767,
+              "fpr": 0.04111231656483755,
+              "n_support": 138842
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 156355,
+          "roc_auc_macro": 0.9900303029685245,
+          "pr_auc_macro": 0.6882758080892525
+        },
+        "hash_level": {
+          "macro_f1": 0.6728401496733487,
+          "weighted_f1": 0.9899443430898073,
+          "mcc": 0.9789340583386145,
+          "macro_fpr": 0.003356874318593712,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9989462592202318,
+              "precision": 1.0,
+              "recall": 0.9978947368421053,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.7058823529411765,
+              "precision": 0.6666666666666666,
+              "recall": 0.75,
+              "fpr": 0.0038809831824062097,
+              "n_support": 8
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.001282051282051282,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9865319865319865,
+              "precision": 0.9865319865319865,
+              "recall": 0.9865319865319865,
+              "fpr": 0.008264462809917356,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 781,
+          "n_hashes": 781
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.6728401496733487,
+        "train_test_hash_macro_f1_gap": 0.3271598503266513,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 1.3949265591173265e-05,
+      "open_set": {
+        "unknown_detection_rate": 0.1317724849875177,
+        "known_unknown_auroc": 0.5766355647153686,
+        "open_set_f1": 0.494575073967434,
+        "aupr_unknown": 0.16185202413472025,
+        "fpr_at_95_tpr": 0.8682275150124823,
+        "oscr": 0.575679929619918,
+        "n_unknown": 14821,
+        "n_known": 156355,
+        "n_unknown_hashes": 21,
+        "n_unknown_rows": 14821,
+        "held_out_family": "Gafgyt",
+        "hash_level": {
+          "unknown_detection_rate": 0.09523809523809523,
+          "known_unknown_auroc": 0.4721053594293031,
+          "open_set_f1": 0.4817710669384442,
+          "aupr_unknown": 0.0529721176021633,
+          "fpr_at_95_tpr": 0.8095238095238095,
+          "oscr": 0.4713127248338516,
+          "n_unknown": 21,
+          "n_known": 781,
+          "n_hashes": 802,
+          "confusion_matrix": [
+            [
+              474,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              285,
+              11
+            ],
+            [
+              0,
+              0,
+              0,
+              19,
+              2
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "model": "lgbm",
+      "elapsed_s": 15.400892399997247,
+      "held_out_family": "Gafgyt",
+      "n_train_hashes": 2730,
+      "n_val_hashes": 390,
+      "n_test_hashes": 802,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.6398438891688146,
+          "weighted_f1": 0.9843871939822337,
+          "mcc": 0.9446074403228875,
+          "macro_fpr": 0.024095538175884768,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9938467517326252,
+              "precision": 1.0,
+              "recall": 0.9877687652890433,
+              "fpr": 0.0,
+              "n_support": 15534
+            },
+            "DarkNexus": {
+              "f1": 0.5725709716113555,
+              "precision": 1.0,
+              "recall": 0.4011204481792717,
+              "fpr": 0.0,
+              "n_support": 1785
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 454
+            },
+            "Mirai": {
+              "f1": 0.9929578333312779,
+              "precision": 0.9860141572978666,
+              "recall": 1.0,
+              "fpr": 0.09638215270353907,
+              "n_support": 120768
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 138541,
+          "roc_auc_macro": 0.9899371132366237,
+          "pr_auc_macro": 0.7235484284544427
+        },
+        "hash_level": {
+          "macro_f1": 0.6886039040069545,
+          "weighted_f1": 0.9899998203545712,
+          "mcc": 0.9816103993055423,
+          "macro_fpr": 0.003615702479338843,
+          "per_class": {
+            "Benign": {
+              "f1": 0.996832101372756,
+              "precision": 1.0,
+              "recall": 0.9936842105263158,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.7692307692307693,
+              "precision": 1.0,
+              "recall": 0.625,
+              "fpr": 0.0,
+              "n_support": 8
+            },
+            "Generic": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 1
+            },
+            "Mirai": {
+              "f1": 0.9883527454242929,
+              "precision": 0.9769736842105263,
+              "recall": 1.0,
+              "fpr": 0.014462809917355372,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai"
+          ],
+          "n_samples": 781,
+          "n_hashes": 781
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.6886039040069545,
+        "train_test_hash_macro_f1_gap": 0.3113960959930455,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 7.69355385510373e-08,
+      "open_set": {
+        "unknown_detection_rate": 0.2411443222454625,
+        "known_unknown_auroc": 0.5502639995049452,
+        "open_set_f1": 0.4551378954569234,
+        "aupr_unknown": 0.17458911779032987,
+        "fpr_at_95_tpr": 0.7588556777545374,
+        "oscr": 0.5492394953199806,
+        "n_unknown": 14821,
+        "n_known": 138541,
+        "n_unknown_hashes": 21,
+        "n_unknown_rows": 14821,
+        "held_out_family": "Gafgyt",
+        "hash_level": {
+          "unknown_detection_rate": 0.23809523809523808,
+          "known_unknown_auroc": 0.4552161453569904,
+          "open_set_f1": 0.4678606118662404,
+          "aupr_unknown": 0.07175858074428026,
+          "fpr_at_95_tpr": 0.7142857142857143,
+          "oscr": 0.45466739832937014,
+          "n_unknown": 21,
+          "n_known": 781,
+          "n_hashes": 802,
+          "confusion_matrix": [
+            [
+              466,
+              0,
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              283,
+              14
+            ],
+            [
+              0,
+              0,
+              0,
+              16,
+              5
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Generic",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    }
+  ],
+  "Generic": [
+    {
+      "seed": 42,
+      "model": "lgbm",
+      "elapsed_s": 16.511182800000824,
+      "held_out_family": "Generic",
+      "n_train_hashes": 2742,
+      "n_val_hashes": 392,
+      "n_test_hashes": 788,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.5915360537662653,
+          "weighted_f1": 0.9439349353580634,
+          "mcc": 0.8540163220114939,
+          "macro_fpr": 0.05579127622764319,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9994105318312811,
+              "precision": 0.9988217581985992,
+              "recall": 1.0,
+              "fpr": 0.00017348895935539213,
+              "n_support": 15259
+            },
+            "DarkNexus": {
+              "f1": 0.39098786828422877,
+              "precision": 0.5720081135902637,
+              "recall": 0.296998420221169,
+              "fpr": 0.003603357441103891,
+              "n_support": 1899
+            },
+            "Gafgyt": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 3112
+            },
+            "Mirai": {
+              "f1": 0.9757458149495511,
+              "precision": 0.9567197734284518,
+              "recall": 0.9955439428004293,
+              "fpr": 0.21938825851011348,
+              "n_support": 98742
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 119012,
+          "roc_auc_macro": 0.9852709265518748,
+          "pr_auc_macro": 0.7927084012416639
+        },
+        "hash_level": {
+          "macro_f1": 0.6494166060017795,
+          "weighted_f1": 0.9840224524048882,
+          "mcc": 0.9738662884211198,
+          "macro_fpr": 0.005238002617824899,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9989484752891693,
+              "precision": 0.9978991596638656,
+              "recall": 1.0,
+              "fpr": 0.003236245954692557,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.6153846153846154,
+              "precision": 0.8,
+              "recall": 0.5,
+              "fpr": 0.001288659793814433,
+              "n_support": 8
+            },
+            "Gafgyt": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Mirai": {
+              "f1": 0.9833333333333333,
+              "precision": 0.9735973597359736,
+              "recall": 0.9932659932659933,
+              "fpr": 0.01642710472279261,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 784,
+          "n_hashes": 784
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.6494166060017795,
+        "train_test_hash_macro_f1_gap": 0.35058339399822047,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 2.609991450075455e-06,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.5980861038350629,
+        "open_set_f1": 0.43126585157940334,
+        "aupr_unknown": 0.019770086777722642,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.598086103835063,
+        "n_unknown": 1599,
+        "n_known": 119012,
+        "n_unknown_hashes": 4,
+        "n_unknown_rows": 1599,
+        "held_out_family": "Generic",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.3638392857142857,
+          "open_set_f1": 0.4712422432970379,
+          "aupr_unknown": 0.00515802779543945,
+          "fpr_at_95_tpr": 1.0,
+          "oscr": 0.3638392857142857,
+          "n_unknown": 4,
+          "n_known": 784,
+          "n_hashes": 788,
+          "confusion_matrix": [
+            [
+              474,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              3,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              280,
+              17
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "model": "lgbm",
+      "elapsed_s": 15.819222999998601,
+      "held_out_family": "Generic",
+      "n_train_hashes": 2742,
+      "n_val_hashes": 392,
+      "n_test_hashes": 788,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.7333118995217466,
+          "weighted_f1": 0.9616106591202453,
+          "mcc": 0.8741617410721078,
+          "macro_fpr": 0.04933429591151923,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 15294
+            },
+            "DarkNexus": {
+              "f1": 0.6377934807385457,
+              "precision": 0.7615677735438214,
+              "recall": 0.5486274509803921,
+              "fpr": 0.0029622415647128047,
+              "n_support": 2550
+            },
+            "Gafgyt": {
+              "f1": 0.3131768953068592,
+              "precision": 1.0,
+              "recall": 0.18566078116639914,
+              "fpr": 0.0,
+              "n_support": 3738
+            },
+            "Mirai": {
+              "f1": 0.9822772220415814,
+              "precision": 0.9683601586894544,
+              "recall": 0.9966001443774305,
+              "fpr": 0.1943749420813641,
+              "n_support": 128829
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 150411,
+          "roc_auc_macro": 0.9718401044287629,
+          "pr_auc_macro": 0.7722269090110988
+        },
+        "hash_level": {
+          "macro_f1": 0.7756498926782733,
+          "weighted_f1": 0.9895963023893078,
+          "mcc": 0.9817372284630935,
+          "macro_fpr": 0.0034022470839772225,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.7142857142857143,
+              "precision": 0.8333333333333334,
+              "recall": 0.625,
+              "fpr": 0.001288659793814433,
+              "n_support": 8
+            },
+            "Gafgyt": {
+              "f1": 0.4,
+              "precision": 1.0,
+              "recall": 0.25,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Mirai": {
+              "f1": 0.988313856427379,
+              "precision": 0.9801324503311258,
+              "recall": 0.9966329966329966,
+              "fpr": 0.012320328542094456,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 784,
+          "n_hashes": 784
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.7756498926782733,
+        "train_test_hash_macro_f1_gap": 0.22435010732172667,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 1.5578128598203733e-07,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.4290485512264667,
+        "open_set_f1": 0.3911093160315696,
+        "aupr_unknown": 0.010940021638915592,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.4280083993663907,
+        "n_unknown": 1599,
+        "n_known": 150411,
+        "n_unknown_hashes": 4,
+        "n_unknown_rows": 1599,
+        "held_out_family": "Generic",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.1839923469387755,
+          "open_set_f1": 0.3906433511679499,
+          "aupr_unknown": 0.0037546073131857973,
+          "fpr_at_95_tpr": 1.0,
+          "oscr": 0.18367346938775508,
+          "n_unknown": 4,
+          "n_known": 784,
+          "n_hashes": 788,
+          "confusion_matrix": [
+            [
+              473,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              6
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              278,
+              19
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "model": "lgbm",
+      "elapsed_s": 16.307174000001396,
+      "held_out_family": "Generic",
+      "n_train_hashes": 2742,
+      "n_val_hashes": 392,
+      "n_test_hashes": 788,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.5978704049572974,
+          "weighted_f1": 0.9501290566599216,
+          "mcc": 0.8561673648737809,
+          "macro_fpr": 0.052113763238904945,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9995470721449369,
+              "precision": 0.9990945543914111,
+              "recall": 1.0,
+              "fpr": 0.0001247249369693622,
+              "n_support": 15448
+            },
+            "DarkNexus": {
+              "f1": 0.41435068216270843,
+              "precision": 0.5242966751918159,
+              "recall": 0.34252297410192145,
+              "fpr": 0.005937702013551368,
+              "n_support": 2394
+            },
+            "Gafgyt": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 2554
+            },
+            "Mirai": {
+              "f1": 0.9775838655215444,
+              "precision": 0.962699581635327,
+              "recall": 0.9929356284774322,
+              "fpr": 0.20239262600509905,
+              "n_support": 107299
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 127695,
+          "roc_auc_macro": 0.9710305496081808,
+          "pr_auc_macro": 0.7482414022620596
+        },
+        "hash_level": {
+          "macro_f1": 0.6752380952380953,
+          "weighted_f1": 0.9869314868804665,
+          "mcc": 0.9791318579468498,
+          "macro_fpr": 0.003915594106564491,
+          "per_class": {
+            "Benign": {
+              "f1": 1.0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.7142857142857143,
+              "precision": 0.8333333333333334,
+              "recall": 0.625,
+              "fpr": 0.001288659793814433,
+              "n_support": 8
+            },
+            "Gafgyt": {
+              "f1": 0.0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Mirai": {
+              "f1": 0.9866666666666667,
+              "precision": 0.976897689768977,
+              "recall": 0.9966329966329966,
+              "fpr": 0.014373716632443531,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 784,
+          "n_hashes": 784
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.6752380952380953,
+        "train_test_hash_macro_f1_gap": 0.3247619047619047,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 0.0002888343035704066,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.318221829048026,
+        "open_set_f1": 0.4374633105914401,
+        "aupr_unknown": 0.010720136203115066,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.318221829048026,
+        "n_unknown": 1599,
+        "n_known": 127695,
+        "n_unknown_hashes": 4,
+        "n_unknown_rows": 1599,
+        "held_out_family": "Generic",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.13456632653061223,
+          "open_set_f1": 0.4728213023149732,
+          "aupr_unknown": 0.0035977660730095633,
+          "fpr_at_95_tpr": 1.0,
+          "oscr": 0.13456632653061223,
+          "n_unknown": 4,
+          "n_known": 784,
+          "n_hashes": 788,
+          "confusion_matrix": [
+            [
+              473,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              2,
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              286,
+              11
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "model": "lgbm",
+      "elapsed_s": 16.051639400000568,
+      "held_out_family": "Generic",
+      "n_train_hashes": 2742,
+      "n_val_hashes": 392,
+      "n_test_hashes": 788,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.7633425453969651,
+          "weighted_f1": 0.9757348088203275,
+          "mcc": 0.8984000184060117,
+          "macro_fpr": 0.034831466380213394,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9992469139844798,
+              "precision": 1.0,
+              "recall": 0.998494961392488,
+              "fpr": 0.0,
+              "n_support": 15282
+            },
+            "DarkNexus": {
+              "f1": 0.4605695509309967,
+              "precision": 0.49210064365125805,
+              "recall": 0.43283582089552236,
+              "fpr": 0.0054715423067467645,
+              "n_support": 1943
+            },
+            "Gafgyt": {
+              "f1": 0.6060606060606061,
+              "precision": 1.0,
+              "recall": 0.43478260869565216,
+              "fpr": 0.0,
+              "n_support": 2737
+            },
+            "Mirai": {
+              "f1": 0.9874931106117777,
+              "precision": 0.9812391170027523,
+              "recall": 0.9938273360830607,
+              "fpr": 0.1338543232141068,
+              "n_support": 140620
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 160582,
+          "roc_auc_macro": 0.9803321738937345,
+          "pr_auc_macro": 0.7779180262967238
+        },
+        "hash_level": {
+          "macro_f1": 0.8297254165330401,
+          "weighted_f1": 0.9891916186000675,
+          "mcc": 0.9791350910798841,
+          "macro_fpr": 0.0037244120324308305,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9989462592202318,
+              "precision": 1.0,
+              "recall": 0.9978947368421053,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.6666666666666666,
+              "precision": 0.7142857142857143,
+              "recall": 0.625,
+              "fpr": 0.002577319587628866,
+              "n_support": 8
+            },
+            "Gafgyt": {
+              "f1": 0.6666666666666666,
+              "precision": 1.0,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Mirai": {
+              "f1": 0.9866220735785953,
+              "precision": 0.9800664451827242,
+              "recall": 0.9932659932659933,
+              "fpr": 0.012320328542094456,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 784,
+          "n_hashes": 784
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.8297254165330401,
+        "train_test_hash_macro_f1_gap": 0.1702745834669599,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 8.278635536307357e-06,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.5430987941151428,
+        "open_set_f1": 0.5136695081495475,
+        "aupr_unknown": 0.013189175606828325,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.5428909315473159,
+        "n_unknown": 1599,
+        "n_known": 160582,
+        "n_unknown_hashes": 4,
+        "n_unknown_rows": 1599,
+        "held_out_family": "Generic",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.4716198979591837,
+          "open_set_f1": 0.5434878410224779,
+          "aupr_unknown": 0.006813932809664583,
+          "fpr_at_95_tpr": 1.0,
+          "oscr": 0.47130102040816324,
+          "n_unknown": 4,
+          "n_known": 784,
+          "n_hashes": 788,
+          "confusion_matrix": [
+            [
+              472,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              5
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              278,
+              18
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "model": "lgbm",
+      "elapsed_s": 16.125353399998858,
+      "held_out_family": "Generic",
+      "n_train_hashes": 2742,
+      "n_val_hashes": 392,
+      "n_test_hashes": 788,
+      "closed_set": {
+        "flow_level": {
+          "macro_f1": 0.7641610984256542,
+          "weighted_f1": 0.9768249426481468,
+          "mcc": 0.9235137321225606,
+          "macro_fpr": 0.033016290851296315,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9984203230278217,
+              "precision": 1.0,
+              "recall": 0.9968456289429638,
+              "fpr": 0.0,
+              "n_support": 15534
+            },
+            "DarkNexus": {
+              "f1": 0.3356643356643357,
+              "precision": 1.0,
+              "recall": 0.20168067226890757,
+              "fpr": 0.0,
+              "n_support": 1785
+            },
+            "Gafgyt": {
+              "f1": 0.7334083239595051,
+              "precision": 1.0,
+              "recall": 0.5790408525754884,
+              "fpr": 0.0,
+              "n_support": 2815
+            },
+            "Mirai": {
+              "f1": 0.9891514110509545,
+              "precision": 0.9785356796900226,
+              "recall": 1.0,
+              "fpr": 0.13206516340518526,
+              "n_support": 121221
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 141355,
+          "roc_auc_macro": 0.9914235661610591,
+          "pr_auc_macro": 0.8135708552885437
+        },
+        "hash_level": {
+          "macro_f1": 0.8294836480367831,
+          "weighted_f1": 0.9885855184203293,
+          "mcc": 0.979203456522879,
+          "macro_fpr": 0.004106776180698152,
+          "per_class": {
+            "Benign": {
+              "f1": 0.9978902953586498,
+              "precision": 1.0,
+              "recall": 0.9957894736842106,
+              "fpr": 0.0,
+              "n_support": 475
+            },
+            "DarkNexus": {
+              "f1": 0.6666666666666666,
+              "precision": 1.0,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "n_support": 8
+            },
+            "Gafgyt": {
+              "f1": 0.6666666666666666,
+              "precision": 1.0,
+              "recall": 0.5,
+              "fpr": 0.0,
+              "n_support": 4
+            },
+            "Mirai": {
+              "f1": 0.9867109634551495,
+              "precision": 0.9737704918032787,
+              "recall": 1.0,
+              "fpr": 0.01642710472279261,
+              "n_support": 297
+            }
+          },
+          "evaluable_classes": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai"
+          ],
+          "n_samples": 784,
+          "n_hashes": 784
+        }
+      },
+      "diagnostics": {
+        "train_hash_macro_f1": 1.0,
+        "test_hash_macro_f1": 0.8294836480367831,
+        "train_test_hash_macro_f1_gap": 0.1705163519632169,
+        "note": "train_hash_macro_f1 near 1.0 reflects SAR-as-hash-identity structure (see honest_project_review.md), not model overfitting \u2014 test_hash_macro_f1 is the metric that reflects generalization."
+      },
+      "open_set_threshold": 0.03745412198617715,
+      "open_set": {
+        "unknown_detection_rate": 0.0,
+        "known_unknown_auroc": 0.617321723286208,
+        "open_set_f1": 0.6094592413403841,
+        "aupr_unknown": 0.016282394457080112,
+        "fpr_at_95_tpr": 1.0,
+        "oscr": 0.6173217232862082,
+        "n_unknown": 1599,
+        "n_known": 141355,
+        "n_unknown_hashes": 4,
+        "n_unknown_rows": 1599,
+        "held_out_family": "Generic",
+        "hash_level": {
+          "unknown_detection_rate": 0.0,
+          "known_unknown_auroc": 0.4783163265306123,
+          "open_set_f1": 0.6617355662800609,
+          "aupr_unknown": 0.006449752584842317,
+          "fpr_at_95_tpr": 1.0,
+          "oscr": 0.4783163265306123,
+          "n_unknown": 4,
+          "n_known": 784,
+          "n_hashes": 788,
+          "confusion_matrix": [
+            [
+              472,
+              0,
+              0,
+              2,
+              1
+            ],
+            [
+              0,
+              4,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              296,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "Benign",
+            "DarkNexus",
+            "Gafgyt",
+            "Mirai",
+            "UNKNOWN"
+          ]
+        }
+      }
+    }
+  ]
+}

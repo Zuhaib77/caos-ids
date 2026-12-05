@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv*/
+data/caos/fused/
+results/caos/predictions/
+results/caos/checkpoints/
+results/caos/queue/
+*.log

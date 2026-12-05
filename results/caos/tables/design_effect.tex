@@ -1,0 +1,19 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Pseudo-replication in flow-level open-set evaluation for CAOS-IDS (mean over five seeds). SE\textsubscript{iid} is the bootstrap standard error of the flow-level AUROC when flows are resampled independently; SE\textsubscript{cluster} resamples whole hashes. The design effect is the variance ratio, and the effective sample size is the number of flows divided by it. Flows were uniformly subsampled to 60{,}000 per run, which lowers the design effect relative to the full data.}
+\label{tab:design-effect}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrcccccc}
+\toprule
+\textbf{Fold} & \textbf{Hashes} & \textbf{AUROC\textsubscript{hash}} & \textbf{AUROC\textsubscript{flow}} & \textbf{SE\textsubscript{iid}} & \textbf{SE\textsubscript{cluster}} & \textbf{Design effect} & \textbf{ESS} \\
+\midrule
+same-arch DarkNexus & 816 & 0.79 & 0.46 & 0.003 & 0.047 & 193 & 359 \\
+same-arch Gafgyt & 802 & 0.87 & 0.69 & 0.003 & 0.067 & 485 & 143 \\
+\textrightarrow{}ARM DarkNexus & 4547 & 0.51 & 0.78 & 0.003 & 0.039 & 238 & 317 \\
+same-arch Generic & 788 & 0.77 & 0.47 & 0.005 & 0.068 & 245 & 326 \\
+\textrightarrow{}ARM Tsunami & 4547 & 0.31 & 0.50 & 0.015 & 0.084 & 41 & 2301 \\
+\bottomrule
+\end{tabular}}
+\end{table}

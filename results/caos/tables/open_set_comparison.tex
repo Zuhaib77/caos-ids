@@ -1,0 +1,44 @@
+\begin{table*}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Open-set detection, hash level, mean \textpm{} standard deviation over five seeds. n is the held-out family's independent test-hash count (Generic and Tsunami have n\textless{}50, so the intervals for these families are wide). AUROC/AUPR/FPR@95\%TPR/OSCR are threshold-curve statistics from the test distribution itself; UDR is the deployed operating point (threshold calibrated on known-only validation data); Known-F1 is closed-set macro-F1 on the known classes in the same test split, at the same level.}
+\label{tab:open-set-comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llccccccc}
+\toprule
+\textbf{Fold} & \textbf{Model} & \textbf{n} & \textbf{AUROC} & \textbf{AUPR} & \textbf{FPR@95} & \textbf{OSCR} & \textbf{UDR} & \textbf{Known-F1} \\
+\midrule
+same-arch DarkNexus & CAOS-IDS & 39 & 0.79\textpm{}0.02 & 0.11\textpm{}0.02 & 0.90\textpm{}0.04 & 0.79\textpm{}0.02 & 0.08\textpm{}0.05 & 0.66\textpm{}0.10 \\
+ & RF & 39 & 0.63\textpm{}0.02 & 0.07\textpm{}0.01 & 0.91\textpm{}0.03 & 0.62\textpm{}0.03 & 0.01\textpm{}0.01 & 0.58\textpm{}0.04 \\
+ & XGBoost & 39 & 0.34\textpm{}0.02 & 0.04\textpm{}0.00 & 0.93\textpm{}0.01 & 0.34\textpm{}0.02 & 0.03\textpm{}0.02 & 0.73\textpm{}0.14 \\
+ & LightGBM & 39 & 0.32\textpm{}0.03 & 0.04\textpm{}0.00 & 0.94\textpm{}0.04 & 0.32\textpm{}0.03 & 0.03\textpm{}0.02 & 0.63\textpm{}0.09 \\
+ & Plain MLP & 39 & 0.77\textpm{}0.02 & 0.10\textpm{}0.01 & 0.91\textpm{}0.05 & 0.76\textpm{}0.02 & 0.07\textpm{}0.04 & 0.66\textpm{}0.08 \\
+\midrule
+same-arch Gafgyt & CAOS-IDS & 21 & 0.87\textpm{}0.02 & 0.12\textpm{}0.03 & 0.71\textpm{}0.19 & 0.86\textpm{}0.02 & 0.06\textpm{}0.04 & 0.57\textpm{}0.06 \\
+ & RF & 21 & 0.84\textpm{}0.01 & 0.12\textpm{}0.01 & 0.62\textpm{}0.10 & 0.84\textpm{}0.01 & 0.13\textpm{}0.12 & 0.64\textpm{}0.04 \\
+ & XGBoost & 21 & 0.52\textpm{}0.06 & 0.05\textpm{}0.01 & 0.80\textpm{}0.08 & 0.52\textpm{}0.06 & 0.10\textpm{}0.08 & 0.75\textpm{}0.10 \\
+ & LightGBM & 21 & 0.43\textpm{}0.05 & 0.05\textpm{}0.01 & 0.82\textpm{}0.06 & 0.43\textpm{}0.05 & 0.14\textpm{}0.05 & 0.70\textpm{}0.05 \\
+ & Plain MLP & 21 & 0.82\textpm{}0.05 & 0.08\textpm{}0.03 & 0.86\textpm{}0.12 & 0.81\textpm{}0.05 & 0.07\textpm{}0.05 & 0.58\textpm{}0.07 \\
+\midrule
+same-arch Generic (n\textless{}50) & CAOS-IDS & 4 & 0.77\textpm{}0.05 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.76\textpm{}0.05 & 0.00\textpm{}0.00 & 0.61\textpm{}0.03 \\
+ & RF & 4 & 0.81\textpm{}0.07 & 0.02\textpm{}0.00 & 0.95\textpm{}0.10 & 0.82\textpm{}0.04 & 0.05\textpm{}0.10 & 0.69\textpm{}0.07 \\
+ & XGBoost & 4 & 0.29\textpm{}0.10 & 0.00\textpm{}0.00 & 1.00\textpm{}0.00 & 0.29\textpm{}0.10 & 0.00\textpm{}0.00 & 0.78\textpm{}0.07 \\
+ & LightGBM & 4 & 0.33\textpm{}0.14 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.33\textpm{}0.14 & 0.00\textpm{}0.00 & 0.75\textpm{}0.08 \\
+ & Plain MLP & 4 & 0.72\textpm{}0.05 & 0.01\textpm{}0.00 & 1.00\textpm{}0.00 & 0.71\textpm{}0.05 & 0.00\textpm{}0.00 & 0.60\textpm{}0.03 \\
+\midrule
+$\to$ARM Tsunami (n\textless{}50) & CAOS-IDS & 3 & 0.31\textpm{}0.16 & 0.00\textpm{}0.01 & 0.93\textpm{}0.13 & 0.17\textpm{}0.12 & 0.47\textpm{}0.45 & 0.19\textpm{}0.08 \\
+ & RF & 3 & 0.62\textpm{}0.10 & 0.00\textpm{}0.00 & 1.00\textpm{}0.00 & 0.33\textpm{}0.05 & 1.00\textpm{}0.00 & 0.15\textpm{}0.00 \\
+ & XGBoost & 3 & 0.53\textpm{}0.25 & 0.00\textpm{}0.00 & 0.87\textpm{}0.16 & 0.30\textpm{}0.11 & 0.60\textpm{}0.49 & 0.15\textpm{}0.00 \\
+ & LightGBM & 3 & 0.54\textpm{}0.18 & 0.00\textpm{}0.00 & 1.00\textpm{}0.00 & 0.32\textpm{}0.08 & 0.73\textpm{}0.39 & 0.15\textpm{}0.00 \\
+ & Plain MLP & 3 & 0.11\textpm{}0.03 & 0.00\textpm{}0.00 & 1.00\textpm{}0.00 & 0.08\textpm{}0.06 & 0.00\textpm{}0.00 & 0.11\textpm{}0.07 \\
+\midrule
+$\to$ARM DarkNexus & CAOS-IDS & 88 & 0.51\textpm{}0.05 & 0.02\textpm{}0.00 & 0.96\textpm{}0.03 & 0.25\textpm{}0.12 & 0.60\textpm{}0.14 & 0.13\textpm{}0.05 \\
+ & RF & 88 & 0.54\textpm{}0.06 & 0.02\textpm{}0.00 & 0.94\textpm{}0.04 & 0.27\textpm{}0.02 & 1.00\textpm{}0.00 & 0.15\textpm{}0.00 \\
+ & XGBoost & 88 & 0.40\textpm{}0.04 & 0.02\textpm{}0.00 & 0.98\textpm{}0.02 & 0.28\textpm{}0.04 & 0.93\textpm{}0.07 & 0.15\textpm{}0.00 \\
+ & LightGBM & 88 & 0.50\textpm{}0.03 & 0.02\textpm{}0.00 & 0.97\textpm{}0.02 & 0.26\textpm{}0.03 & 1.00\textpm{}0.00 & 0.15\textpm{}0.00 \\
+ & Plain MLP & 88 & 0.47\textpm{}0.06 & 0.02\textpm{}0.01 & 0.95\textpm{}0.02 & 0.09\textpm{}0.11 & 0.16\textpm{}0.19 & 0.08\textpm{}0.05 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

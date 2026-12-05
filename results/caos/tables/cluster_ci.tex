@@ -1,0 +1,31 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Hash-level open-set AUROC with 95\% hash-cluster bootstrap intervals (1000 replicates, hashes resampled within the known and unknown strata, mean over five seeds). The final column gives the mean paired AUROC difference (CAOS-IDS minus the row model) and, in parentheses, the number of seeds whose paired interval excludes zero. Folds with fewer than 20 unknown hashes are omitted.}
+\label{tab:cluster-ci}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrccc}
+\toprule
+\textbf{Fold} & \textbf{Model} & \textbf{n} & \textbf{n\textsubscript{unk}} & \textbf{AUROC} & \textbf{95\% CI} & $\Delta$\textbf{AUROC} \\
+\midrule
+same-arch DarkNexus & CAOS-IDS & 816 & 39 & 0.79\textpm{}0.03 & [0.75, 0.83] & --- \\
+ & Plain MLP &  &  & 0.77\textpm{}0.02 & [0.72, 0.81] & +0.02 (1/5) \\
+ & RF &  &  & 0.63\textpm{}0.02 & [0.55, 0.71] & +0.16 (5/5) \\
+ & XGBoost &  &  & 0.34\textpm{}0.03 & [0.25, 0.43] & +0.45 (5/5) \\
+ & LightGBM &  &  & 0.32\textpm{}0.03 & [0.24, 0.41] & +0.47 (5/5) \\
+\midrule
+same-arch Gafgyt & CAOS-IDS & 802 & 21 & 0.87\textpm{}0.02 & [0.82, 0.91] & --- \\
+ & Plain MLP &  &  & 0.82\textpm{}0.06 & [0.76, 0.86] & +0.05 (3/5) \\
+ & RF &  &  & 0.84\textpm{}0.01 & [0.76, 0.91] & +0.03 (0/5) \\
+ & XGBoost &  &  & 0.52\textpm{}0.07 & [0.36, 0.67] & +0.35 (5/5) \\
+ & LightGBM &  &  & 0.43\textpm{}0.06 & [0.27, 0.60] & +0.44 (5/5) \\
+\midrule
+\textrightarrow{}ARM DarkNexus & CAOS-IDS & 4791 & 88 & 0.51\textpm{}0.06 & [0.45, 0.56] & --- \\
+ & Plain MLP &  &  & 0.47\textpm{}0.07 & [0.41, 0.54] & +0.03 (4/5) \\
+ & RF &  &  & 0.54\textpm{}0.07 & [0.49, 0.60] & \textminus{}0.04 (2/5) \\
+ & XGBoost &  &  & 0.40\textpm{}0.04 & [0.34, 0.47] & +0.10 (3/5) \\
+ & LightGBM &  &  & 0.50\textpm{}0.03 & [0.44, 0.56] & +0.01 (2/5) \\
+\bottomrule
+\end{tabular}}
+\end{table}

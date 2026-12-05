@@ -1,0 +1,23 @@
+\begin{table}[!htb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Out-of-sample threshold-rule selection for CAOS-IDS. For each held-out fold the label-free rule with the highest mean informedness on the other folds is chosen, subject to a mean known-reject rate of at most 0.10 over all other folds, closed-set folds included (target quantile if none qualifies); the deployed rule is never a candidate. Hash level, mean \textpm{} standard deviation over five seeds. Informedness is undefined for closed-set folds.}
+\label{tab:calibration-lofo}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+ & & \multicolumn{2}{c}{\textbf{Informedness}} & \multicolumn{2}{c}{\textbf{Known rejected}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+\textbf{Held-out fold} & \textbf{Selected rule} & \textbf{Selected} & \textbf{Deployed} & \textbf{Selected} & \textbf{Deployed} \\
+\midrule
+\textrightarrow{}x86 (closed set) & Target quantile & --- & --- & 0.05\textpm{}0.00 & 0.46\textpm{}0.17 \\
+\textrightarrow{}MIPS (closed set) & Target quantile & --- & --- & 0.05\textpm{}0.00 & 0.02\textpm{}0.01 \\
+same-arch DarkNexus & Target quantile & 0.05\textpm{}0.05 & 0.04\textpm{}0.05 & 0.05\textpm{}0.00 & 0.04\textpm{}0.02 \\
+same-arch Gafgyt & Target quantile & 0.19\textpm{}0.18 & 0.02\textpm{}0.04 & 0.05\textpm{}0.00 & 0.03\textpm{}0.02 \\
+\textrightarrow{}ARM DarkNexus & Target quantile & \textminus{}0.01\textpm{}0.03 & \textminus{}0.01\textpm{}0.11 & 0.05\textpm{}0.00 & 0.61\textpm{}0.14 \\
+same-arch Generic & Target quantile & \textminus{}0.05\textpm{}0.00 & \textminus{}0.03\textpm{}0.01 & 0.05\textpm{}0.00 & 0.03\textpm{}0.01 \\
+\textrightarrow{}ARM Tsunami & Target quantile & 0.02\textpm{}0.15 & \textminus{}0.09\textpm{}0.22 & 0.05\textpm{}0.00 & 0.56\textpm{}0.37 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,13 @@
+unit,scope,signal,mean,std
+family_DarkNexus,ARM (unseen),1 - max softmax,0.534183209943363,0.05812032775907601
+family_DarkNexus,ARM (unseen),Energy,0.5432320762376046,0.06543722397893591
+family_DarkNexus,ARM (unseen),Ensemble,0.5056238281174492,0.0509234810463139
+family_DarkNexus,ARM (unseen),Prototype distance,0.4837028589101734,0.025860951619192492
+family_DarkNexus,same-arch,1 - max softmax,0.7913671913671914,0.026907000609741678
+family_DarkNexus,same-arch,Energy,0.7918159918159918,0.024372311490265777
+family_DarkNexus,same-arch,Ensemble,0.7888459888459888,0.022985527177517413
+family_DarkNexus,same-arch,Prototype distance,0.6098604098604099,0.07689744871573652
+family_Tsunami,ARM (unseen),1 - max softmax,0.31947925368978,0.11909387582279476
+family_Tsunami,ARM (unseen),Energy,0.21222500696184907,0.09950978428323434
+family_Tsunami,ARM (unseen),Ensemble,0.31034530771372876,0.16263453643974876
+family_Tsunami,ARM (unseen),Prototype distance,0.4748955722639933,0.24340447016281952

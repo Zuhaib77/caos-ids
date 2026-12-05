@@ -1,0 +1,42 @@
+# Requirements for the CAOS-IDS subpackage (src/caos/).
+# Separate from requirements.txt (the original WSL/Linux venv for the
+# published PCAP-SAR benchmark) so that pipeline stays untouched and
+# reproducible on its own. This file targets a native Windows Python 3.12
+# venv (venv312/) with CUDA-enabled PyTorch for an RTX 4070 Laptop GPU.
+#
+# Install order matters for torch (CUDA wheel comes from a separate index):
+#   venv312\Scripts\python -m pip install -r requirements_caos.txt \
+#       --extra-index-url https://download.pytorch.org/whl/cu121
+
+# Data handling
+pandas==2.2.2
+pyarrow==16.1.0
+numpy==1.26.4
+
+# Machine Learning
+scikit-learn==1.5.0
+xgboost==2.0.3
+lightgbm==4.3.0
+# Not used for CAOS-IDS training (no SMOTE — see plan's "No SMOTE" design
+# decision), but required at import time: src/preprocessing.py (reused as-is
+# for impute_missing) imports imblearn.over_sampling at module level.
+imbalanced-learn==0.12.3
+
+# Deep Learning (CUDA build resolved via --extra-index-url at install time)
+torch==2.3.1
+
+# Statistics
+scipy==1.13.1
+
+# Visualisation
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# Utilities
+pyyaml==6.0.1
+loguru==0.7.2
+tqdm==4.66.4
+joblib==1.4.2
+
+# Testing
+pytest==8.2.2
